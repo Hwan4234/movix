@@ -227,7 +227,6 @@ body{
 .about-card p { margin: 0; color: #cfd1d4; line-height: 1.55; }
 .about-emoji { font-size: 22px; }
 
-/* 태그 */
 .about-stack { margin-top: 22px; }
 .about-stack h2, .about-credits h2 { margin: 18px 0 10px; }
 .tags { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }

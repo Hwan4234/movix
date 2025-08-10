@@ -1,4 +1,3 @@
-// src/components/MovieCard.jsx
 export default function MovieCard({ movie, onClick, saved = false, children }) {
   return (
     <button className="card" onClick={onClick} aria-label={`${movie.title} 상세 보기`}>
